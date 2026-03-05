@@ -2,8 +2,6 @@
 
 ## 🎮 CSC 461/561 Program 5 - Final Version
 
-**Status**: ✅ **COMPLETE** - All Parts 1-6 + Multiple Extra Credit Features Implemented
-
 ---
 
 ## 📁 Files Included
