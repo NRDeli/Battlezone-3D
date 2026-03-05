@@ -1,7 +1,7 @@
 # Battlezone 3D Game - Complete Implementation
 
 ## 🎮 CSC 461/561 Program 5 - Final Version
-
+[SYLLABUS LINK](https://engineeringonline.ncsu.edu/wp-content/uploads/sites/280/2025/08/CSC-461_561.syllabus.2025.1.pdf)
 ---
 
 ## 📁 Files Included
