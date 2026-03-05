@@ -7,7 +7,7 @@
 ## 📁 Files Included
 
 1. **index.html** - Main HTML file (entry point)
-2. **game.js** - Complete game logic (~1000+ lines, fully commented)
+2. **game.js** - Complete game logic (~2400+ lines, fully commented)
 3. **gl-matrix-min.js** - Note file (download from CDN or use CDN link in HTML)
 4. **README.md** - This comprehensive documentation
 
