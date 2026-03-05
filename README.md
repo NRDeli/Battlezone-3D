@@ -397,7 +397,3 @@ This is a **complete, polished, feature-rich** implementation of the Battlezone 
 ✅ Smooth performance  
 ✅ Intuitive controls  
 ✅ Engaging gameplay  
-
-**Grade Potential: 114% (CSC 461) or 104.67% (CSC 561)**
-
-**Ready for submission and demonstration!** 🚀
